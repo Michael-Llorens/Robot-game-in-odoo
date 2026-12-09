@@ -34,10 +34,11 @@ This project was designed to improve my backend logic using Python within the Od
 
 ## 👨‍💻 Author
 
-**Michael Llorens Barberá**  
+**Michael Llorens Barberà**  
 Full-stack Developer | JS, Kotlin, Java, Python, PHP, C++, Hibernate, Spring Boot, SQL, and APIs.  
-📧 [LinkedIn](https://www.linkedin.com/in/michael-llorens-barbera-32b9272b3/)  
-🌐 [Portfolio](https://github.com/Michael-Llorens)
+💼 [LinkedIn](https://www.linkedin.com/in/michael-llorens-barbera-32b9272b3/)  
+📧 [metalogicweb@gmail.com](mailto:metalogicweb@gmail.com)  
+🌐 [Portfolio](https://portafolio-michael-eight.vercel.app)
 
 ---
 
@@ -46,4 +47,7 @@ Full-stack Developer | JS, Kotlin, Java, Python, PHP, C++, Hibernate, Spring Boo
 Clone this repository into your Odoo `addons` directory and restart your Odoo server:
 
 ```bash
-git clone https://github.com/Michael-Llorens/odoo-robot-game.git
+git clone https://github.com/Michael-Llorens/Robot-game-in-odoo.git
+```
+
+The module itself is the `JocOdooRobots` folder.
