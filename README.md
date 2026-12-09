@@ -47,4 +47,4 @@ Full-stack Developer | JS, Kotlin, Java, Python, PHP, C++, Hibernate, Spring Boo
 Clone this repository into your Odoo `addons` directory and restart your Odoo server:
 
 ```bash
-git clone https://github.com/Michael-Llorens/odoo-robot-game.git
+git clone https://github.com/Michael-Llorens/Robot-game-in-odoo.git
