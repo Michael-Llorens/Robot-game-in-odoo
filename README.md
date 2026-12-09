@@ -48,3 +48,6 @@ Clone this repository into your Odoo `addons` directory and restart your Odoo se
 
 ```bash
 git clone https://github.com/Michael-Llorens/Robot-game-in-odoo.git
+```
+
+The module itself is the `JocOdooRobots` folder.
